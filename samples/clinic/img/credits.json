@@ -1,14 +1,33 @@
 [
  {
-  "file": "img/hero.webp",
-  "name": "Andrea De Santis",
-  "user": "https://unsplash.com/@santesson89",
-  "photo": "https://unsplash.com/photos/an-empty-room-with-white-walls-and-a-black-door-q8fe785r5nU"
- },
- {
   "file": "img/waiting.webp",
   "name": "Tasha Kostyuk",
   "user": "https://unsplash.com/@tashakostyuk",
   "photo": "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8"
+ },
+ {
+  "file": "img/exterior.webp",
+  "name": "Dimitris Asproloupos",
+  "photo": "https://unsplash.com/photos/a-building-with-many-windows-and-a-street-light-in-front-of-it-wbVrN0fsbqw"
+ },
+ {
+  "file": "img/lobby.webp",
+  "name": "rawkkim",
+  "photo": "https://unsplash.com/photos/a-white-room-with-a-tree-in-the-center-X8Y3CJA0aNs"
+ },
+ {
+  "file": "img/exam.webp",
+  "name": "Irshad Pathan",
+  "photo": "https://unsplash.com/photos/modern-office-with-desk-chairs-and-computer-bdeLBIPYUrE"
+ },
+ {
+  "file": "img/treatment.webp",
+  "name": "Irshad Pathan",
+  "photo": "https://unsplash.com/photos/a-modern-hospital-room-with-an-adjustable-bed-3EIraOmufG4"
+ },
+ {
+  "file": "img/endoscopy.webp",
+  "name": "Zoshua Colah",
+  "photo": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-a-desk-_fdWqec7VRo"
  }
 ]

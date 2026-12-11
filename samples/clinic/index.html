@@ -7,7 +7,7 @@
   <meta name="description" content="동네 의원 홈페이지 샘플 디자인 (실제 병원 아님)" />
   <meta name="robots" content="noindex" />
   <meta property="og:title" content="맑은숲 내과의원 — 병원 홈페이지 샘플" />
-  <meta property="og:image" content="https://nssy139-spec.github.io/brightflow/samples/clinic/img/hero.webp" />
+  <meta property="og:image" content="https://nssy139-spec.github.io/brightflow/samples/clinic/img/exterior.webp" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
     :root { --bg: #f6faf9; --ink: #13312b; --muted: #5b716c; --line: #dbe8e4; --green: #128a6f; --green-soft: #e3f4ef; --navy: #0f2a3d; }
@@ -29,14 +29,28 @@
     .nav ul a { text-decoration: none; color: var(--muted); }
     .tel-top { text-decoration: none; font-weight: 800; color: var(--green); font-size: 16px; }
 
-    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; padding: 56px 0 64px; }
-    .hero h1 { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.28; letter-spacing: -0.03em; margin: 10px 0 14px; }
-    .hero .eyebrow { color: var(--green); font-weight: 800; font-size: 14px; }
-    .hero p { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
-    .hero img { border-radius: 22px; aspect-ratio: 4 / 3; object-fit: cover; }
-    .quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .quick a { text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
-    .quick a.main { background: var(--green); color: #fff; border-color: var(--green); }
+    /* 첫 화면: 병원 건물 전체 사진 */
+    .hero { position: relative; min-height: 76vh; display: flex; align-items: flex-end; color: #fff; overflow: hidden; }
+    .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 30, 26, 0.05) 25%, rgba(10, 30, 26, 0.78)); }
+    .hero .wrap { position: relative; z-index: 1; width: 100%; padding-bottom: 46px; }
+    .hero h1 { font-size: clamp(30px, 4.4vw, 50px); line-height: 1.28; letter-spacing: -0.03em; margin: 10px 0 12px; }
+    .hero .eyebrow { display: inline-block; background: var(--green); color: #fff; font-weight: 800; font-size: 13.5px; padding: 4px 12px; border-radius: 999px; }
+    .hero p { font-size: 17px; margin: 0 0 24px; max-width: 560px; opacity: 0.92; }
+    .quick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 760px; }
+    .quick a { text-decoration: none; background: rgba(255, 255, 255, 0.95); color: var(--ink); border-radius: 14px; padding: 14px 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .quick a.main { background: var(--green); color: #fff; }
+
+    /* 병원 둘러보기 */
+    .tour { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .tour-grid { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: auto auto; gap: 14px; }
+    .tour figure { margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: var(--green-soft); }
+    .tour figure img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 10; }
+    .tour figure.big { grid-row: span 2; }
+    .tour figure.big img { aspect-ratio: auto; min-height: 100%; }
+    .tour figcaption { position: absolute; left: 12px; bottom: 12px; right: 12px; background: rgba(255, 255, 255, 0.94); border-radius: 12px; padding: 10px 14px; font-size: 14px; color: var(--muted); }
+    .tour figcaption b { display: block; color: var(--ink); font-size: 15.5px; }
+    .tour-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
 
     section { padding: 72px 0; }
     .title { margin-bottom: 28px; }
@@ -53,7 +67,7 @@
     .box h3 { margin: 0 0 8px; font-size: 17px; }
     .box ul { margin: 0; padding-left: 18px; color: var(--muted); }
 
-    .care { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .care { background: var(--bg); }
     .care-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .care-card { border: 1px solid var(--line); border-radius: 16px; padding: 20px; background: var(--bg); }
     .care-card .ico { font-size: 26px; }
@@ -79,8 +93,13 @@
 
     @media (max-width: 860px) {
       .nav ul, .tel-top { display: none; }
-      .hero, .hours, .visit { grid-template-columns: 1fr; }
-      .hero img { order: -1; }
+      .hours, .visit { grid-template-columns: 1fr; }
+      .hero { min-height: 74vh; }
+      .hero > img { object-position: 78% 92%; }
+      .quick { grid-template-columns: 1fr 1fr; }
+      .tour-grid, .tour-row { grid-template-columns: 1fr; }
+      .tour figure.big { grid-row: auto; }
+      .tour figure.big img { aspect-ratio: 16 / 10; }
       .care-grid { grid-template-columns: 1fr 1fr; }
       .doctor { grid-template-columns: 1fr; }
       .doctor .avatar { width: 120px; font-size: 40px; }
@@ -100,21 +119,21 @@
     </div>
   </header>
 
-  <main id="top" class="wrap">
-    <div class="hero">
-      <div>
-        <div class="eyebrow">동네 주치의 · 내과 · 건강검진</div>
+  <main id="top">
+    <section class="hero" style="padding:0">
+      <img src="img/exterior.webp" alt="병원 건물 외관" />
+      <div class="wrap">
+        <span class="eyebrow">동네 주치의 · 내과 · 건강검진</span>
         <h1>가까이에서 오래 함께하는<br />우리 동네 내과</h1>
         <p>감기·소화기 질환부터 고혈압·당뇨 같은 만성질환 관리, 국가건강검진까지 한곳에서 진료합니다.</p>
         <div class="quick">
-          <a class="main" href="#hours">🕘 진료시간 보기</a>
+          <a class="main" href="#hours">🕘 진료시간</a>
           <a href="tel:010-0000-0000">📞 전화 문의</a>
-          <a href="#care">🩺 검진 안내</a>
+          <a href="#tour">🏥 병원 둘러보기</a>
           <a href="#visit">📍 오시는 길</a>
         </div>
       </div>
-      <img src="img/hero.webp" alt="밝고 깨끗한 병원 내부" />
-    </div>
+    </section>
   </main>
 
   <section id="hours">
@@ -128,6 +147,21 @@
           <tr><th>일요일 · 공휴일</th><td class="off">휴진</td></tr>
         </table>
         <div class="box"><h3>접수 안내</h3><ul><li>진료 마감 30분 전까지 접수해 주세요.</li><li>내시경은 사전 예약제로 진행합니다.</li><li>신분증을 꼭 지참해 주세요.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tour" class="tour">
+    <div class="wrap">
+      <div class="title"><small>TOUR</small><h2>병원 둘러보기</h2></div>
+      <div class="tour-grid">
+        <figure class="big"><img src="img/lobby.webp" alt="접수·대기실" loading="lazy" /><figcaption><b>접수 · 대기실</b>넓고 밝은 대기 공간, 순서 안내 화면</figcaption></figure>
+        <figure><img src="img/exam.webp" alt="진료실" loading="lazy" /><figcaption><b>진료실</b>1:1로 충분히 설명하는 진료 공간</figcaption></figure>
+        <figure><img src="img/treatment.webp" alt="처치·검사실" loading="lazy" /><figcaption><b>처치 · 검사실</b>수액·처치와 기본 검사를 하는 공간</figcaption></figure>
+      </div>
+      <div class="tour-row">
+        <figure><img src="img/waiting.webp" alt="복도와 대기 의자" loading="lazy" /><figcaption><b>복도 · 검사 대기</b>검사실·화장실로 바로 이어지는 동선</figcaption></figure>
+        <figure><img src="img/endoscopy.webp" alt="내시경실" loading="lazy" /><figcaption><b>내시경실 · 회복실</b>검사 후 편하게 쉬는 회복 공간</figcaption></figure>
       </div>
     </div>
   </section>
@@ -163,7 +197,7 @@
       <div class="title"><small>LOCATION</small><h2>오시는 길</h2></div>
       <div class="visit">
         <div class="map">🗺️ 실제 제작 시 네이버·카카오 지도가 들어가요<br />○○시 ○○구 ○○로 88, 3층 · ○○역 1번 출구 도보 2분<br />건물 지하 주차장 1시간 무료</div>
-        <img src="img/waiting.webp" alt="병원 대기 공간" loading="lazy" />
+        <div class="map">🚗 주차 안내<br />건물 지하 주차장 1시간 무료 (진료 시 주차권 지급)<br />대중교통: ○○역 1번 출구 · 버스 ○○번 ○○정류장 하차</div>
       </div>
       <p class="law">ℹ️ 병원 홈페이지는 의료법(의료광고 규정)을 지켜 만들어요. 치료 후기·전후 사진·'최고' 같은 표현·할인 광고 없이 정보 중심으로 구성하고, 필요한 경우 의료광고 사전 심의를 안내해 드려요.</p>
     </div>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>결 인테리어 — 샘플 홈페이지</title>
+  <meta name="description" content="인테리어 업체 홈페이지 샘플 디자인 (실제 업체 아님)" />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="결 인테리어 — 인테리어 홈페이지 샘플" />
+  <meta property="og:image" content="https://nssy139-spec.github.io/brightflow/samples/interior/img/hero.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root { --bg: #f4f2ee; --ink: #1d1b18; --muted: #6f6a62; --line: #dcd6cc; --wood: #8b6a48; --dark: #1d1b18; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; line-height: 1.65; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .serif { font-family: "Noto Serif KR", serif; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .sample-bar { background: #000; color: #ddd6cb; font-size: 13px; text-align: center; padding: 8px 16px; }
+    .sample-bar a { color: #e6c49c; font-weight: 700; }
+    header.nav { position: sticky; top: 0; z-index: 10; background: rgba(244, 242, 238, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 20px; }
+    .logo { font-family: "Noto Serif KR", serif; font-weight: 700; font-size: 21px; text-decoration: none; letter-spacing: 0.02em; }
+    .logo span { font-family: "Pretendard Variable"; font-size: 11px; letter-spacing: 0.3em; color: var(--muted); margin-left: 8px; }
+    .nav ul { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+    .nav ul a { text-decoration: none; color: var(--muted); }
+    .quote-top { text-decoration: none; background: var(--ink); color: #fff; padding: 10px 18px; font-size: 14px; font-weight: 700; }
+
+    .hero { position: relative; height: 82vh; min-height: 520px; color: #fff; display: flex; align-items: flex-end; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.62), rgba(0,0,0,0.05) 70%); }
+    .hero .wrap { position: relative; z-index: 1; padding-bottom: 70px; width: 100%; }
+    .hero small { letter-spacing: 0.3em; font-size: 12.5px; opacity: 0.85; }
+    .hero h1 { font-family: "Noto Serif KR", serif; font-size: clamp(32px, 5vw, 58px); line-height: 1.3; margin: 12px 0 16px; font-weight: 700; }
+    .hero p { max-width: 480px; font-size: 17px; opacity: 0.9; margin: 0 0 26px; }
+    .btn { display: inline-block; padding: 14px 24px; font-weight: 700; text-decoration: none; font-size: 15px; }
+    .btn.light { background: #fff; color: var(--ink); }
+    .btn.line { border: 1px solid rgba(255,255,255,0.7); color: #fff; margin-left: 6px; }
+
+    .stats { background: var(--dark); color: #e8e2d8; }
+    .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stats div { padding: 26px 18px; border-left: 1px solid rgba(255,255,255,0.1); }
+    .stats div:first-child { border-left: 0; }
+    .stats b { display: block; font-family: "Noto Serif KR", serif; font-size: 26px; color: #fff; }
+    .stats span { font-size: 13.5px; color: #b9b1a5; }
+
+    section { padding: 88px 0; }
+    .head { margin-bottom: 36px; display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; }
+    .head small { color: var(--wood); letter-spacing: 0.25em; font-size: 12.5px; font-weight: 700; }
+    .head h2 { font-family: "Noto Serif KR", serif; font-size: clamp(26px, 3.6vw, 38px); margin: 6px 0 0; }
+    .head p { margin: 0; color: var(--muted); max-width: 420px; }
+
+    .works { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-auto-rows: 260px; gap: 14px; }
+    .work { position: relative; overflow: hidden; background: #ddd; }
+    .work img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+    .work:hover img { transform: scale(1.04); }
+    .work figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,0.65)); font-size: 14px; }
+    .work figcaption b { display: block; font-size: 16px; }
+    .work.big { grid-row: span 2; }
+    .work.tall { grid-row: span 2; }
+
+    .process { background: #ebe7e0; }
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-top: 1px solid var(--line); }
+    .step { padding: 24px 18px 8px 0; }
+    .step b { font-family: "Noto Serif KR", serif; color: var(--wood); font-size: 22px; }
+    .step h3 { margin: 6px 0 6px; font-size: 17px; }
+    .step p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .plan-img { margin-top: 32px; background: #fff; border: 1px solid var(--line); width: 100%; max-height: 320px; object-fit: cover; }
+
+    .price { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .pcard { background: #fff; border: 1px solid var(--line); padding: 24px; }
+    .pcard h3 { margin: 0 0 4px; font-size: 18px; }
+    .pcard .won { font-family: "Noto Serif KR", serif; font-size: 22px; color: var(--wood); margin: 8px 0 10px; }
+    .pcard ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+    .fine { font-size: 13px; color: var(--muted); margin-top: 12px; }
+
+    .quote { background: var(--dark); color: #e8e2d8; }
+    .quote .head h2 { color: #fff; }
+    .quote .head p { color: #b9b1a5; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+    input, select, textarea { padding: 13px 14px; border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.06); color: #fff; font: inherit; font-size: 15px; }
+    select option { color: #000; }
+    textarea { min-height: 96px; resize: vertical; }
+    .full { grid-column: span 2; }
+    .agree { flex-direction: row; align-items: flex-start; gap: 10px; font-weight: 500; font-size: 13.5px; color: #cfc8bd; }
+    .agree input { width: 18px; height: 18px; margin-top: 2px; }
+    .submit { background: #e6c49c; color: #1d1b18; border: 0; padding: 16px; font-weight: 800; font-size: 16px; cursor: pointer; }
+    .formmsg { color: #e6c49c; min-height: 20px; font-size: 14px; }
+
+    footer { padding: 30px 0 110px; font-size: 13px; color: var(--muted); text-align: center; }
+    .dock { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 20; display: none; gap: 8px; }
+    .dock a { flex: 1; text-align: center; padding: 14px 0; font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,0.2); }
+    .dock .call { background: #fff; color: var(--ink); }
+    .dock .q { background: var(--ink); color: #fff; }
+
+    @media (max-width: 860px) {
+      .nav ul, .quote-top { display: none; }
+      .stats .wrap { grid-template-columns: 1fr 1fr; }
+      .stats div:nth-child(3) { border-left: 0; }
+      .works { grid-template-columns: 1fr 1fr; grid-auto-rows: 190px; }
+      .work.big { grid-column: span 2; grid-row: span 1; }
+      .steps, .price { grid-template-columns: 1fr; }
+      form { grid-template-columns: 1fr; }
+      .full { grid-column: auto; }
+      section { padding: 60px 0; }
+      .dock { display: flex; }
+      .btn.line { margin: 8px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">샘플 디자인입니다 — 실제 업체가 아니에요. <a href="../../index.html">← 제작자 포트폴리오로</a></div>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#top">결 인테리어<span>GYEOL</span></a>
+      <ul><li><a href="#works">시공 사례</a></li><li><a href="#process">진행 과정</a></li><li><a href="#price">비용 안내</a></li><li><a href="#quote">견적 문의</a></li></ul>
+      <a class="quote-top" href="#quote">무료 견적 받기</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:0">
+      <img src="img/hero.webp" alt="밝고 넓은 거실 인테리어" />
+      <div class="wrap">
+        <small>RESIDENTIAL INTERIOR</small>
+        <h1>오래 살수록 편한 집,<br />생활의 결을 설계합니다</h1>
+        <p>아파트·주택 전체 리모델링부터 부분 시공까지. 현장 실측부터 사후 관리까지 한 팀이 끝까지 책임집니다.</p>
+        <a class="btn light" href="#quote">무료 견적 받기</a><a class="btn line" href="#works">시공 사례 보기</a>
+      </div>
+    </section>
+
+    <div class="stats" aria-label="소개 지표 (예시)">
+      <div class="wrap">
+        <div><b>32평</b><span>평균 시공 평형 (예시)</span></div>
+        <div><b>5~6주</b><span>전체 리모델링 기간 (예시)</span></div>
+        <div><b>1년</b><span>무상 A/S (예시)</span></div>
+        <div><b>3D 시안</b><span>계약 전 미리 확인</span></div>
+      </div>
+    </div>
+
+    <section id="works">
+      <div class="wrap">
+        <div class="head"><div><small>PORTFOLIO</small><h2>시공 사례</h2></div><p>실제 제작 시에는 업체의 시공 전·후 사진과 평형·기간·비용 정보로 채워요.</p></div>
+        <div class="works">
+          <figure class="work big" style="margin:0"><img src="img/hero.webp" alt="거실 리모델링" loading="lazy" /><figcaption><b>34평 아파트 전체 리모델링</b>거실 · 화이트 우드 톤</figcaption></figure>
+          <figure class="work" style="margin:0"><img src="img/kitchen.webp" alt="주방 시공" loading="lazy" /><figcaption><b>주방 ㄷ자 상판 교체</b>24평 · 2주</figcaption></figure>
+          <figure class="work tall" style="margin:0"><img src="img/bath.webp" alt="욕실 시공" loading="lazy" /><figcaption><b>욕실 건식 리모델링</b>타일 · 수납장</figcaption></figure>
+          <figure class="work" style="margin:0"><img src="img/bedroom.webp" alt="침실 시공" loading="lazy" /><figcaption><b>안방 붙박이장 + 조명</b>29평 · 10일</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="process">
+      <div class="wrap">
+        <div class="head"><div><small>PROCESS</small><h2>진행 과정</h2></div><p>공사 중에도 단계마다 사진으로 진행 상황을 공유해 드려요.</p></div>
+        <div class="steps">
+          <div class="step"><b>01</b><h3>상담 · 실측</h3><p>방문 실측 후 원하는 스타일과 예산을 정리해요.</p></div>
+          <div class="step"><b>02</b><h3>설계 · 3D 시안</h3><p>도면과 3D 시안으로 완성 모습을 미리 확인해요.</p></div>
+          <div class="step"><b>03</b><h3>견적 · 계약</h3><p>항목별 상세 견적서로 추가 비용 없이 계약해요.</p></div>
+          <div class="step"><b>04</b><h3>시공</h3><p>공정표대로 진행하고 매일 현장 사진을 보내 드려요.</p></div>
+          <div class="step"><b>05</b><h3>완공 · A/S</h3><p>최종 점검 후 인계, 이후 무상 A/S를 지원해요.</p></div>
+        </div>
+        <img class="plan-img" src="img/plan.webp" alt="인테리어 설계 스케치" loading="lazy" />
+      </div>
+    </section>
+
+    <section id="price">
+      <div class="wrap">
+        <div class="head"><div><small>COST GUIDE</small><h2>비용 안내</h2></div><p>현장 상태와 자재에 따라 달라져요. 아래는 이해를 돕기 위한 예시예요.</p></div>
+        <div class="price">
+          <div class="pcard"><h3>부분 시공</h3><div class="won">상담 후 견적</div><ul><li>도배·장판, 주방, 욕실 등</li><li>공간별 선택 시공</li><li>기간 3일~2주</li></ul></div>
+          <div class="pcard"><h3>전체 리모델링</h3><div class="won">평형·자재별 견적</div><ul><li>철거부터 마감까지</li><li>설계·3D 시안 포함</li><li>기간 4~7주</li></ul></div>
+          <div class="pcard"><h3>상가·사무실</h3><div class="won">현장 실측 후 견적</div><ul><li>카페·매장·오피스</li><li>야간·주말 공사 협의</li><li>간판·조명 연계</li></ul></div>
+        </div>
+        <p class="fine">※ 샘플 페이지의 기간·지표는 예시입니다.</p>
+      </div>
+    </section>
+
+    <section id="quote" class="quote">
+      <div class="wrap">
+        <div class="head"><div><small style="color:#e6c49c">FREE QUOTE</small><h2>무료 견적 문의</h2></div><p>간단히 남겨 주시면 영업일 기준 하루 안에 연락드려요.</p></div>
+        <form id="qform" novalidate>
+          <label>성함<input name="name" autocomplete="name" placeholder="홍길동" /></label>
+          <label>연락처<input name="tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" /></label>
+          <label>공간<select name="space"><option>아파트</option><option>주택</option><option>상가·사무실</option></select></label>
+          <label>평형<input name="size" inputmode="numeric" placeholder="예: 32" /></label>
+          <label class="full">요청 사항<textarea name="memo" placeholder="원하는 시공 범위, 희망 일정 등을 적어 주세요"></textarea></label>
+          <label class="agree full"><input type="checkbox" name="agree" /> <span>[필수] 개인정보 수집·이용 동의 — 수집 항목: 성함·연락처·공간 정보 / 목적: 견적 상담 / 보유 기간: 상담 종료 후 1년. 동의를 거부할 수 있으나 이 경우 상담이 어렵습니다.</span></label>
+          <button class="submit full" type="submit">견적 문의 보내기</button>
+          <p class="formmsg full" id="formmsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© 결 인테리어 (샘플) · 제작 BRIGHTFLOW — <a href="../../index.html">포트폴리오 보기</a><br />사진: <span id="credits">Unsplash</span></footer>
+  <nav class="dock" aria-label="빠른 연결"><a class="call" href="tel:010-0000-0000">📞 전화 상담</a><a class="q" href="#quote">📝 무료 견적</a></nav>
+
+  <script>
+    document.getElementById('qform').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = e.target, msg = document.getElementById('formmsg');
+      if (!f.agree.checked) { msg.textContent = '개인정보 수집·이용에 동의해 주세요.'; return; }
+      msg.textContent = '샘플 페이지라 실제로 전송되지는 않아요. 실제 제작 시 문자·카카오톡·메일로 바로 알림이 가도록 연결해요.';
+    });
+    fetch('img/credits.json').then((r) => r.json()).then((list) => {
+      const el = document.getElementById('credits'); el.textContent = '';
+      list.forEach((c, i) => { const a = document.createElement('a'); a.href = c.photo + '?utm_source=brightflow_portfolio&utm_medium=referral'; a.textContent = c.name; a.target = '_blank'; a.rel = 'noopener'; el.append(a, document.createTextNode(i < list.length - 1 ? ', ' : ' / Unsplash')); });
+    }).catch(() => {});
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+ {
+  "file": "img/hero.webp",
+  "name": "Wco Global",
+  "user": "https://unsplash.com/@wcoglobal",
+  "photo": "https://unsplash.com/photos/woman-wrapped-in-towels-in-a-sauna-SlpmIhUd860"
+ },
+ {
+  "file": "img/towel.webp",
+  "name": "Magnus Jonasson",
+  "user": "https://unsplash.com/@magnusjonasson",
+  "photo": "https://unsplash.com/photos/green-leaf-plants-arXLEg5T338"
+ },
+ {
+  "file": "img/room.webp",
+  "name": "Cherosi",
+  "user": "https://unsplash.com/@cherosi",
+  "photo": "https://unsplash.com/photos/white-and-black-round-table-near-white-wall-AV0KNliGvQc"
+ }
+]

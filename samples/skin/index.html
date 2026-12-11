@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>데이로그 스킨케어 — 샘플 홈페이지</title>
+  <meta name="description" content="피부관리샵 홈페이지 샘플 디자인 (실제 매장 아님)" />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="데이로그 스킨케어 — 피부관리샵 홈페이지 샘플" />
+  <meta property="og:image" content="https://nssy139-spec.github.io/brightflow/samples/skin/img/hero.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root { --bg: #fbf7f3; --ink: #3a2e2a; --muted: #8a7a72; --line: #eee2d9; --peach: #e9b8a1; --peach-deep: #c98a70; --sand: #f4ebe3; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; line-height: 1.7; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .en { font-family: "Cormorant Garamond", serif; font-style: italic; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .sample-bar { background: var(--ink); color: #f2e6dd; font-size: 13px; text-align: center; padding: 8px 16px; }
+    .sample-bar a { color: var(--peach); font-weight: 700; }
+    header.nav { position: sticky; top: 0; z-index: 10; background: rgba(251, 247, 243, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+    .logo { text-decoration: none; font-weight: 300; letter-spacing: 0.32em; font-size: 16px; }
+    .logo b { font-weight: 700; }
+    .nav ul { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+    .nav ul a { text-decoration: none; color: var(--muted); }
+    .book-top { text-decoration: none; background: var(--peach-deep); color: #fff; padding: 9px 18px; border-radius: 999px; font-size: 14px; font-weight: 700; }
+
+    .hero { position: relative; min-height: 80vh; display: grid; align-items: center; overflow: hidden; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(251,247,243,0.96) 0%, rgba(251,247,243,0.82) 38%, rgba(251,247,243,0) 70%); }
+    .hero .wrap { position: relative; z-index: 1; width: 100%; }
+    .hero .en { font-size: 22px; color: var(--peach-deep); }
+    .hero h1 { font-size: clamp(30px, 4.4vw, 50px); line-height: 1.3; font-weight: 600; letter-spacing: -0.03em; margin: 6px 0 14px; }
+    .hero p { color: var(--muted); max-width: 400px; margin: 0 0 26px; font-size: 16.5px; }
+    .btn { display: inline-block; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 700; font-size: 15px; }
+    .btn.main { background: var(--peach-deep); color: #fff; }
+    .btn.line { border: 1px solid var(--peach-deep); color: var(--peach-deep); margin-left: 6px; }
+
+    section { padding: 84px 0; }
+    .head { text-align: center; margin-bottom: 36px; }
+    .head .en { color: var(--peach-deep); font-size: 20px; }
+    .head h2 { margin: 2px 0 6px; font-size: clamp(26px, 3.4vw, 34px); font-weight: 600; letter-spacing: -0.03em; }
+    .head p { margin: 0; color: var(--muted); }
+
+    .menu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .m { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 22px 18px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+    .m h3 { margin: 0; font-size: 18px; font-weight: 700; }
+    .m .won { font-weight: 800; color: var(--peach-deep); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .m p { grid-column: span 2; margin: 2px 0 0; color: var(--muted); font-size: 14.5px; }
+    .m .time { grid-column: span 2; font-size: 13px; color: var(--ink); background: var(--sand); border-radius: 8px; padding: 2px 10px; justify-self: start; }
+    .fine { text-align: center; color: var(--muted); font-size: 13px; margin-top: 16px; }
+
+    .first { background: var(--sand); }
+    .first-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+    .first-grid img { border-radius: 24px; aspect-ratio: 4 / 3; object-fit: cover; }
+    .first ol { margin: 0; padding: 0; list-style: none; counter-reset: f; }
+    .first li { position: relative; padding: 0 0 18px 44px; }
+    .first li::before { counter-increment: f; content: counter(f); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--peach); color: #fff; font-weight: 800; display: grid; place-items: center; font-size: 14px; }
+    .first li b { display: block; font-size: 16.5px; }
+    .first li span { color: var(--muted); font-size: 14.5px; }
+
+    .space { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; }
+    .space img { border-radius: 20px; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+    .info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
+    .info div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; font-size: 14.5px; line-height: 1.8; }
+    .info b { display: block; color: var(--peach-deep); }
+
+    footer { padding: 30px 0 110px; font-size: 13px; color: var(--muted); text-align: center; }
+    .dock { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 20; display: none; gap: 8px; }
+    .dock a { flex: 1; text-align: center; padding: 14px 0; border-radius: 14px; font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,0.15); }
+    .dock .call { background: #fff; color: var(--ink); }
+    .dock .book { background: var(--peach-deep); color: #fff; }
+
+    @media (max-width: 860px) {
+      .nav ul, .book-top { display: none; }
+      .hero { min-height: 68vh; align-items: end; }
+      .hero::after { background: linear-gradient(0deg, rgba(251,247,243,0.97) 30%, rgba(251,247,243,0.2) 75%); }
+      .hero .wrap { padding-bottom: 40px; }
+      .menu, .first-grid, .space, .info { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+      .dock { display: flex; }
+      .btn.line { margin: 8px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">샘플 디자인입니다 — 실제 매장이 아니에요. <a href="../../index.html">← 제작자 포트폴리오로</a></div>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#top"><b>DAYLOG</b> SKIN</a>
+      <ul><li><a href="#menu">관리 메뉴</a></li><li><a href="#first">첫 방문</a></li><li><a href="#visit">오시는 길</a></li></ul>
+      <a class="book-top" href="#visit">예약하기</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:0">
+      <img src="img/hero.webp" alt="편안한 스파 분위기" />
+      <div class="wrap">
+        <div class="en">a day for your skin</div>
+        <h1>바쁜 하루 끝,<br />피부에게 주는 쉼</h1>
+        <p>피부 상태를 먼저 살피고 그날에 맞는 관리를 해 드려요. 1인 1실, 예약제로 조용하게.</p>
+        <a class="btn main" href="#visit">예약 안내</a><a class="btn line" href="#menu">관리 메뉴</a>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="head"><div class="en">care menu</div><h2>관리 메뉴</h2><p>모든 관리는 피부 상태 상담 후 진행해요.</p></div>
+        <div class="menu">
+          <div class="m"><h3>수분 집중 관리</h3><span class="won">70,000원</span><p>당기고 건조한 피부에 수분과 보습을 채워요.</p><span class="time">⏱ 60분</span></div>
+          <div class="m"><h3>진정 관리</h3><span class="won">70,000원</span><p>붉고 예민해진 피부를 편안하게 진정시켜요.</p><span class="time">⏱ 60분</span></div>
+          <div class="m"><h3>각질·모공 관리</h3><span class="won">80,000원</span><p>묵은 각질과 피지를 정돈해 피부결을 매끄럽게.</p><span class="time">⏱ 70분</span></div>
+          <div class="m"><h3>등 관리</h3><span class="won">60,000원</span><p>손이 닿지 않는 등 피부를 깨끗하게 정돈해요.</p><span class="time">⏱ 50분</span></div>
+          <div class="m"><h3>데콜테 + 페이스</h3><span class="won">90,000원</span><p>목·어깨 라인까지 함께 풀어 주는 관리.</p><span class="time">⏱ 80분</span></div>
+          <div class="m"><h3>10회 정기권</h3><span class="won">상담 후 안내</span><p>꾸준한 관리를 원하시는 분께 맞춤 구성해 드려요.</p><span class="time">⏱ 회당 60분~</span></div>
+        </div>
+        <p class="fine">※ 샘플 가격입니다. 피부관리실은 레이저·주사 같은 의료행위를 하지 않아요.</p>
+      </div>
+    </section>
+
+    <section id="first" class="first">
+      <div class="wrap first-grid">
+        <img src="img/towel.webp" alt="따뜻한 타월과 돌" loading="lazy" />
+        <div>
+          <div class="head" style="text-align:left;margin-bottom:20px"><div class="en">first visit</div><h2>처음 오시나요?</h2></div>
+          <ol>
+            <li><b>예약</b><span>네이버 예약이나 카카오톡으로 원하는 시간을 골라 주세요.</span></li>
+            <li><b>피부 상담</b><span>피부 고민과 평소 사용하는 화장품을 함께 살펴봐요.</span></li>
+            <li><b>맞춤 관리</b><span>그날 피부 상태에 맞춰 관리 순서를 정해요.</span></li>
+            <li><b>홈케어 안내</b><span>집에서 이어 하면 좋은 관리법을 알려 드려요.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap">
+        <div class="head"><div class="en">visit</div><h2>예약 · 오시는 길</h2><p>실제 제작 시 네이버 예약·카카오톡 채널 버튼으로 바로 연결돼요.</p></div>
+        <div class="space"><img src="img/room.webp" alt="관리실 내부" loading="lazy" /><img src="img/hero.webp" alt="스파 분위기" loading="lazy" style="object-position:center 25%" /></div>
+        <div class="info">
+          <div><b>영업시간</b>화–금 11:00 – 21:00<br />토 10:00 – 18:00 · 일·월 휴무</div>
+          <div><b>위치</b>○○시 ○○구 ○○로 27, 4층<br />○○역 3번 출구 도보 4분</div>
+          <div><b>예약·문의</b>010-0000-0000<br />카카오톡 채널 @daylogskin (예시)</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© DAYLOG SKIN (샘플) · 제작 BRIGHTFLOW — <a href="../../index.html">포트폴리오 보기</a><br />사진: <span id="credits">Unsplash</span></footer>
+  <nav class="dock" aria-label="빠른 연결"><a class="call" href="tel:010-0000-0000">📞 전화</a><a class="book" href="#visit">📅 예약하기</a></nav>
+  <script>
+    fetch('img/credits.json').then((r) => r.json()).then((list) => {
+      const el = document.getElementById('credits'); el.textContent = '';
+      list.forEach((c, i) => { const a = document.createElement('a'); a.href = c.photo + '?utm_source=brightflow_portfolio&utm_medium=referral'; a.textContent = c.name; a.target = '_blank'; a.rel = 'noopener'; el.append(a, document.createTextNode(i < list.length - 1 ? ', ' : ' / Unsplash')); });
+    }).catch(() => {});
+  </script>
+</body>
+</html>

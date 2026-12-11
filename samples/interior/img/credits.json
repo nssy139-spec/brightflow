@@ -1,0 +1,32 @@
+[
+ {
+  "file": "img/hero.webp",
+  "name": "Prydumano Design",
+  "user": "https://unsplash.com/@prydumanodesign",
+  "photo": "https://unsplash.com/photos/a-modern-living-room-with-a-large-window-vIbxvHj9m9g"
+ },
+ {
+  "file": "img/kitchen.webp",
+  "name": "Stephen Owen",
+  "user": "https://unsplash.com/@stephenowen23",
+  "photo": "https://unsplash.com/photos/a-kitchen-with-white-cabinets-and-marble-counter-tops-rjjAKAp0KSw"
+ },
+ {
+  "file": "img/bedroom.webp",
+  "name": "Le Quan",
+  "user": "https://unsplash.com/@mrkheu",
+  "photo": "https://unsplash.com/photos/a-bedroom-with-a-bed-and-a-chair-ErDrzSvSNv4"
+ },
+ {
+  "file": "img/bath.webp",
+  "name": "Alona Gross",
+  "user": "https://unsplash.com/@alonagrrr",
+  "photo": "https://unsplash.com/photos/a-bathroom-with-a-sink-and-a-mirror-f61KO4nDeJA"
+ },
+ {
+  "file": "img/plan.webp",
+  "name": "Thịnh Lưu",
+  "user": "https://unsplash.com/@majinboo345",
+  "photo": "https://unsplash.com/photos/architectural-drawing-of-a-modern-office-interior-layout-S3cF3QeZ7Zs"
+ }
+]

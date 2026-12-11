@@ -1,0 +1,44 @@
+[
+ {
+  "file": "img/hero.webp",
+  "name": "Tom Chen",
+  "user": "https://unsplash.com/@tomcchen",
+  "photo": "https://unsplash.com/photos/blue-red-and-white-plastic-containers-6DH6BojClJg"
+ },
+ {
+  "file": "img/p1.webp",
+  "name": "filiz conn",
+  "user": "https://unsplash.com/@fconn",
+  "photo": "https://unsplash.com/photos/a-couple-of-cups-sitting-on-top-of-each-other-W6iNMkzMiDQ"
+ },
+ {
+  "file": "img/p2.webp",
+  "name": "Joseph An",
+  "user": "https://unsplash.com/@saebee",
+  "photo": "https://unsplash.com/photos/a-table-with-a-vase-of-flowers-and-a-plate-IMSr94Dvn5U"
+ },
+ {
+  "file": "img/p3.webp",
+  "name": "OMK",
+  "user": "https://unsplash.com/@whyomywhy",
+  "photo": "https://unsplash.com/photos/a-stack-of-bowls-and-a-vase-Uo2W75MB8uU"
+ },
+ {
+  "file": "img/p4.webp",
+  "name": "Natasha Polyakova",
+  "user": "https://unsplash.com/@natashpo",
+  "photo": "https://unsplash.com/photos/a-candle-sitting-on-top-of-a-white-sheet-1719ot75mlg"
+ },
+ {
+  "file": "img/p5.webp",
+  "name": "Eric Human",
+  "user": "https://unsplash.com/@erichuman",
+  "photo": "https://unsplash.com/photos/stack-of-linen-napkins-and-ceramic-cups-on-table-IIXtlWowNpQ"
+ },
+ {
+  "file": "img/p6.webp",
+  "name": "Jesse Kojo Kuntoh",
+  "user": "https://unsplash.com/@jesse_k",
+  "photo": "https://unsplash.com/photos/tea-set-on-wooden-tray-KAnOWRASfJY"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "file": "img/hero.webp",
+  "name": "Greg Trowman",
+  "user": "https://unsplash.com/@gregtrow",
+  "photo": "https://unsplash.com/photos/salon-chairs-with-mirrors-and-products-jsuWg7IXx1k",
+  "alt": "Three black salon chairs facing circular mirrors on a dark wall in a salon"
+ },
+ {
+  "file": "img/styling.webp",
+  "name": "Jenna Oslin",
+  "user": "https://unsplash.com/@jennaoslin",
+  "photo": "https://unsplash.com/photos/hand-styling-blonde-hair-with-brush-MmDO1-ezCE4",
+  "alt": "A hand using a round brush to style long blonde hair"
+ },
+ {
+  "file": "img/cut.webp",
+  "name": "Giorgio Trovato",
+  "user": "https://unsplash.com/@giorgiotrovato",
+  "photo": "https://unsplash.com/photos/black-framed-sunglasses-beside-clear-glass-mug-and-black-handled-scissors-X465FlMcwjg",
+  "alt": "black framed sunglasses beside clear glass mug and black handled scissors"
+ },
+ {
+  "file": "img/color.webp",
+  "name": "Maksim Chernishev",
+  "user": "https://unsplash.com/@primipil",
+  "photo": "https://unsplash.com/photos/woman-in-black-shirt-lying-on-white-textile-PaEFID0r2yo",
+  "alt": "woman in black shirt lying on white textile"
+ }
+]

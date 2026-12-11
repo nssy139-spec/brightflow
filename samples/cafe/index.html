@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>온기 커피 — 샘플 홈페이지</title>
+  <meta name="description" content="동네 카페 원페이지 홈페이지 샘플 디자인 (실제 매장 아님)" />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="온기 커피 — 카페 홈페이지 샘플" />
+  <meta property="og:description" content="휴대폰에서 먼저 보기 좋은 카페 원페이지 홈페이지 샘플" />
+  <meta property="og:image" content="img/hero.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --cream: #f7f1e8; --paper: #fffaf3; --ink: #2b2118; --brown: #6b4a32; --caramel: #c8844a; --muted: #7a6a5c; --line: #e6d9c7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .serif { font-family: "Gowun Batang", serif; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    .sample-bar { background: #2b2118; color: #f7e7d2; font-size: 13px; text-align: center; padding: 8px 16px; }
+    .sample-bar a { color: #ffd29b; font-weight: 700; }
+
+    header.nav { position: sticky; top: 0; z-index: 10; background: rgba(247, 241, 232, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .logo { font-family: "Gowun Batang", serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; }
+    .logo span { color: var(--caramel); }
+    .nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+    .nav ul a { text-decoration: none; color: var(--muted); }
+    .nav ul a:hover { color: var(--ink); }
+
+    .hero { position: relative; min-height: 78vh; display: grid; align-items: end; color: #fff; overflow: hidden; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 12, 6, 0.1) 30%, rgba(20, 12, 6, 0.72)); }
+    .hero .wrap { position: relative; z-index: 1; padding-bottom: 64px; }
+    .hero .eyebrow { font-size: 14px; letter-spacing: 0.18em; opacity: 0.9; }
+    .hero h1 { font-family: "Gowun Batang", serif; font-size: clamp(36px, 6vw, 64px); line-height: 1.2; margin: 10px 0 14px; }
+    .hero p { font-size: 18px; max-width: 520px; opacity: 0.92; margin: 0 0 26px; }
+    .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 15px; }
+    .btn.main { background: var(--caramel); color: #fff; }
+    .btn.ghost { background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.5); }
+
+    section { padding: 84px 0; }
+    .sec-title { text-align: center; margin-bottom: 40px; }
+    .sec-title small { color: var(--caramel); font-weight: 700; letter-spacing: 0.16em; font-size: 13px; }
+    .sec-title h2 { font-family: "Gowun Batang", serif; font-size: clamp(28px, 4vw, 40px); margin: 8px 0 0; }
+
+    .signature { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .signature .photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .signature .photos img { border-radius: 18px; aspect-ratio: 1; object-fit: cover; box-shadow: 0 14px 30px rgba(60, 35, 15, 0.15); }
+    .signature .photos img:last-child { background: #fff; object-fit: contain; padding: 14px; margin-top: 40px; }
+    .signature h3 { font-family: "Gowun Batang", serif; font-size: 30px; margin: 0 0 12px; }
+    .signature p { color: var(--muted); font-size: 16.5px; }
+
+    .menu { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .menu-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 14px; }
+    .menu-card h3 { margin: 0 0 10px; font-size: 18px; color: var(--brown); }
+    .menu-card ul { list-style: none; margin: 0; padding: 0; }
+    .menu-card li { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 15.5px; }
+    .menu-card li:last-child { border-bottom: 0; }
+    .menu-card li b { font-variant-numeric: tabular-nums; }
+    .menu-card .tag { display: inline-block; font-size: 11px; font-weight: 800; color: #fff; background: var(--caramel); border-radius: 6px; padding: 1px 6px; margin-left: 4px; vertical-align: 2px; }
+
+    .story { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; }
+    .story img { border-radius: 22px; aspect-ratio: 4 / 3; object-fit: cover; }
+    .story p { color: var(--muted); font-size: 16.5px; }
+    .story blockquote { margin: 18px 0 0; padding-left: 16px; border-left: 3px solid var(--caramel); font-family: "Gowun Batang", serif; font-size: 19px; color: var(--ink); }
+
+    .visit { background: #2b2118; color: #f7e7d2; }
+    .visit .sec-title h2 { color: #fff; }
+    .visit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .visit-card { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px; padding: 22px; }
+    .visit-card h3 { margin: 0 0 8px; color: #ffd29b; font-size: 16px; }
+    .visit-card p { margin: 0; line-height: 1.8; }
+    .map { margin-top: 18px; height: 220px; border-radius: 18px; background:
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 34px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 34px), #3a2c20;
+      display: grid; place-items: center; color: #e9d5bd; font-size: 14px; text-align: center; }
+
+    footer { padding: 30px 0 110px; font-size: 13px; color: var(--muted); text-align: center; }
+    footer a { color: var(--brown); }
+
+    /* 휴대폰 하단 고정 버튼 */
+    .dock { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 20; display: none; gap: 8px; }
+    .dock a { flex: 1; text-align: center; padding: 14px 0; border-radius: 14px; font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18); }
+    .dock .call { background: #fff; color: var(--ink); }
+    .dock .way { background: var(--caramel); color: #fff; }
+
+    @media (max-width: 760px) {
+      .nav ul { display: none; }
+      .hero { min-height: 72vh; }
+      .signature, .story, .menu-grid, .visit-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+      .dock { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">샘플 디자인입니다 — 실제 매장이 아니에요. <a href="../../index.html">← 제작자 포트폴리오로</a></div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#top">온기<span>.</span>커피</a>
+      <ul>
+        <li><a href="#signature">시그니처</a></li>
+        <li><a href="#menu">메뉴</a></li>
+        <li><a href="#story">이야기</a></li>
+        <li><a href="#visit">오시는 길</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="소개">
+      <img src="img/hero.webp" alt="햇살이 드는 아늑한 카페 창가 자리" />
+      <div class="wrap">
+        <div class="eyebrow">ONGI COFFEE · SINCE 2026</div>
+        <h1>오늘도, 따뜻한<br />한 잔의 쉼</h1>
+        <p>매일 아침 직접 로스팅한 원두와 버터 향 가득한 크루아상. 동네 사랑방 같은 작은 카페입니다.</p>
+        <div class="btns">
+          <a class="btn main" href="#menu">메뉴 보기</a>
+          <a class="btn ghost" href="#visit">오시는 길</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="signature">
+      <div class="wrap signature">
+        <div class="photos">
+          <img src="img/latte.webp" alt="라테 아트가 올라간 따뜻한 라테" loading="lazy" />
+          <img src="img/dessert.webp" alt="버터 크루아상" loading="lazy" />
+        </div>
+        <div>
+          <div class="sec-title" style="text-align:left;margin-bottom:14px"><small>SIGNATURE</small></div>
+          <h3>온기 라테 &amp; 버터 크루아상</h3>
+          <p>고소한 견과 향의 하우스 블렌드에 우유를 부드럽게 더한 온기 라테. 프랑스산 버터로 매일 아침 굽는 크루아상과 함께하면 가장 맛있어요.</p>
+          <p>오전 11시 전에는 크루아상 세트를 <b>1,000원 할인</b>해 드려요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="wrap">
+        <div class="sec-title"><small>MENU</small><h2>메뉴</h2></div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>☕ 커피</h3>
+            <ul>
+              <li><span>아메리카노</span><b>4,000</b></li>
+              <li><span>카페 라테</span><b>4,800</b></li>
+              <li><span>온기 라테 <span class="tag">BEST</span></span><b>5,500</b></li>
+              <li><span>바닐라빈 라테</span><b>5,500</b></li>
+              <li><span>핸드드립 (오늘의 원두)</span><b>6,000</b></li>
+            </ul>
+          </div>
+          <div class="menu-card">
+            <h3>🍵 논커피</h3>
+            <ul>
+              <li><span>제주 말차 라테</span><b>5,800</b></li>
+              <li><span>수제 레몬에이드</span><b>5,500</b></li>
+              <li><span>캐모마일 티</span><b>4,500</b></li>
+              <li><span>초콜릿 라테</span><b>5,300</b></li>
+              <li><span>제철 과일 주스</span><b>6,500</b></li>
+            </ul>
+          </div>
+          <div class="menu-card">
+            <h3>🥐 베이커리</h3>
+            <ul>
+              <li><span>버터 크루아상 <span class="tag">BEST</span></span><b>3,800</b></li>
+              <li><span>소금빵</span><b>3,500</b></li>
+              <li><span>바스크 치즈케이크</span><b>6,500</b></li>
+              <li><span>얼그레이 스콘</span><b>3,900</b></li>
+              <li><span>크루아상 세트 (+음료)</span><b>8,000</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="wrap story">
+        <img src="img/barista.webp" alt="핸드드립 커피를 내리는 모습" loading="lazy" />
+        <div>
+          <div class="sec-title" style="text-align:left;margin-bottom:14px"><small>OUR STORY</small><h2 style="margin-top:8px">한 잔에 담는 온기</h2></div>
+          <p>바쁜 하루 중 잠깐이라도 마음이 따뜻해지는 곳이면 좋겠다는 생각으로 문을 열었어요. 원두는 매주 소량씩 직접 볶고, 우유와 버터는 좋은 것만 고집합니다.</p>
+          <p>노트북 작업, 책 읽기, 혼자만의 시간 모두 환영해요. 콘센트 자리 8석이 준비되어 있어요.</p>
+          <blockquote>“천천히 머물다 가세요.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit">
+      <div class="wrap">
+        <div class="sec-title"><small style="color:#ffd29b">VISIT</small><h2>오시는 길</h2></div>
+        <div class="visit-grid">
+          <div class="visit-card"><h3>영업시간</h3><p>평일 08:00 – 21:00<br />주말 10:00 – 20:00<br />매주 월요일 휴무</p></div>
+          <div class="visit-card"><h3>위치</h3><p>○○시 ○○구 ○○로 12, 1층<br />○○역 2번 출구 도보 3분<br />건물 뒤 주차 2대 가능</p></div>
+          <div class="visit-card"><h3>연락</h3><p>전화 010-0000-0000<br />단체 주문·케이터링 문의 환영<br />인스타그램 @ongi.coffee (예시)</p></div>
+        </div>
+        <div class="map" role="img" aria-label="지도 자리">🗺️ 실제 제작 시 이 자리에 네이버·카카오 지도가 들어갑니다</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    © 온기 커피 (샘플) · 제작 BRIGHTFLOW — <a href="../../index.html">포트폴리오 보기</a><br />
+    사진: <span id="credits">Unsplash</span>
+  </footer>
+
+  <nav class="dock" aria-label="빠른 연결">
+    <a class="call" href="tel:010-0000-0000">📞 전화하기</a>
+    <a class="way" href="#visit">📍 길찾기</a>
+  </nav>
+
+  <script>
+    // 사진 작가 표기 (Unsplash 라이선스 존중)
+    fetch('img/credits.json').then((r) => r.json()).then((list) => {
+      const el = document.getElementById('credits');
+      el.textContent = '';
+      list.forEach((c, i) => {
+        const a = document.createElement('a');
+        a.href = c.photo + '?utm_source=brightflow_portfolio&utm_medium=referral';
+        a.textContent = c.name; a.target = '_blank'; a.rel = 'noopener';
+        el.append(a, document.createTextNode(i < list.length - 1 ? ', ' : ' / Unsplash'));
+      });
+    }).catch(() => {});
+  </script>
+</body>
+</html>

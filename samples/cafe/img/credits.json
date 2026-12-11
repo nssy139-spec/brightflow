@@ -1,0 +1,30 @@
+[
+ {
+  "file": "img/hero.webp",
+  "name": "Mustafa Sheikhmouss",
+  "user": "https://unsplash.com/@xalo_mustafa",
+  "photo": "https://unsplash.com/photos/cafe-tables-with-woven-chairs-TzBFk5nzAKY",
+  "alt": "Round wooden tables and chairs with woven seats in a sunlit cafe window"
+ },
+ {
+  "file": "img/latte.webp",
+  "name": "LUIZ CARLOS SANTI",
+  "user": "https://unsplash.com/@lcsanti",
+  "photo": "https://unsplash.com/photos/a-cup-of-coffee-with-a-heart-on-it-Pn6wH7ii-x4",
+  "alt": "a cup of coffee with a heart on it"
+ },
+ {
+  "file": "img/dessert.webp",
+  "name": "personalgraphic.com",
+  "user": "https://unsplash.com/@personal_graphic",
+  "photo": "https://unsplash.com/photos/a-croissant-sitting-on-top-of-a-white-surface-VzUE5RtCuBA",
+  "alt": "a croissant sitting on top of a white surface"
+ },
+ {
+  "file": "img/barista.webp",
+  "name": "Karl Fredrickson",
+  "user": "https://unsplash.com/@kfred",
+  "photo": "https://unsplash.com/photos/person-filling-glass-container-TYIzeCiZ_60",
+  "alt": "person filling glass container"
+ }
+]
